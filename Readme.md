@@ -31,7 +31,7 @@ src/lib — вспомогательные утилиты и хелперы.
 Как запустить проект
 Чтобы развернуть проект локально, выполните следующие шаги:
 Клонируйте репозиторий:
-git clone https://github.com/your-username/user-nexus-dashboard.git
+git clone https://github.com/Aram2712/user-dashboard.git
 cd users-dashboard
 Установите зависимости:
 
